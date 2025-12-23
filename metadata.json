@@ -1,0 +1,8 @@
+{
+  "name": "CreatorNexus: Unified Creator Dashboard",
+  "description": "A comprehensive data gateway for content creators to manage YouTube, Instagram, TikTok, and Twitter metrics with AI-powered insights and content generation tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
